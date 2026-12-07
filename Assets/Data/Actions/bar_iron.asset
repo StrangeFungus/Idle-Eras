@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fe840747306fd541876dbbc70954ac5, type: 3}
+  m_Name: bar_iron
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Skills.ActionDefinition
+  id: bar_iron
+  displayName: Iron bar
+  skillId: Blacksmithing
+  levelRequirement: 15
+  baseTimeSeconds: 4
+  baseXp: 25
+  masteryXp: 25
+  inputs:
+  - item: {fileID: 11400000, guid: 0604c1b257c1f174bbdf59cc6560abd3, type: 2}
+    quantity: 1
+  primaryOutputs:
+  - item: {fileID: 11400000, guid: c5b98e19c51cf1d4bb37b520345dfcca, type: 2}
+    quantity: 1
+  secondaryDrops:
+  - item: {fileID: 11400000, guid: 1a33fb288f30bf24ca689a269a2ce900, type: 2}
+    quantity: 1
+    tier: 0
+    chancePercent: 16
+    note: Spare iron
+  - item: {fileID: 11400000, guid: 57b8a9b33cbd31047b941849b11494af, type: 2}
+    quantity: 1
+    tier: 1
+    chancePercent: 6
+    note: Small geode
+  speedPenaltyUntilMastery: 1
+  biomeTags:
+  - Mountains
+  eraTags:
+  - Present

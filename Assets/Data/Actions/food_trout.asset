@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fe840747306fd541876dbbc70954ac5, type: 3}
+  m_Name: food_trout
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Skills.ActionDefinition
+  id: food_trout
+  displayName: Cooked trout
+  skillId: Cooking
+  levelRequirement: 15
+  baseTimeSeconds: 4
+  baseXp: 25
+  masteryXp: 25
+  inputs:
+  - item: {fileID: 11400000, guid: 469fc6a6e61734f45b5b821b9991a68d, type: 2}
+    quantity: 1
+  primaryOutputs:
+  - item: {fileID: 11400000, guid: 5aa3e284b1844d14fbee108f6ebe1ca5, type: 2}
+    quantity: 1
+  secondaryDrops:
+  - item: {fileID: 11400000, guid: 5aa3e284b1844d14fbee108f6ebe1ca5, type: 2}
+    quantity: 1
+    tier: 0
+    chancePercent: 16
+    note: Extra portion
+  - item: {fileID: 11400000, guid: 5aa3e284b1844d14fbee108f6ebe1ca5, type: 2}
+    quantity: 1
+    tier: 1
+    chancePercent: 8
+    note: Quality upgrade chance
+  - item: {fileID: 11400000, guid: 14589db97470df84d992f35859ed6ff4, type: 2}
+    quantity: 1
+    tier: 2
+    chancePercent: 2
+    note: Herb-infused variant
+  - item: {fileID: 11400000, guid: 5c51f883140d076479cf0e7a5d4a5d7a, type: 2}
+    quantity: 1
+    tier: 3
+    chancePercent: 0.2
+    note: Unique cooking component
+  - item: {fileID: 11400000, guid: 5aa3e284b1844d14fbee108f6ebe1ca5, type: 2}
+    quantity: 1
+    tier: 4
+    chancePercent: 0.02
+    note: Perfect trout
+  speedPenaltyUntilMastery: 1
+  biomeTags:
+  - Settlements
+  eraTags:
+  - Present

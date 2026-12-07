@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fe840747306fd541876dbbc70954ac5, type: 3}
+  m_Name: food_sardine
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Skills.ActionDefinition
+  id: food_sardine
+  displayName: Cooked sardine
+  skillId: Cooking
+  levelRequirement: 5
+  baseTimeSeconds: 3.2
+  baseXp: 15
+  masteryXp: 15
+  inputs:
+  - item: {fileID: 11400000, guid: 764e7acc040604742b34b77dcf0c0f9a, type: 2}
+    quantity: 1
+  primaryOutputs:
+  - item: {fileID: 11400000, guid: df06c5a3216704f4eb7f01f338360507, type: 2}
+    quantity: 1
+  secondaryDrops:
+  - item: {fileID: 11400000, guid: df06c5a3216704f4eb7f01f338360507, type: 2}
+    quantity: 1
+    tier: 0
+    chancePercent: 17
+    note: Extra portion, filled between shrimp and trout
+  - item: {fileID: 11400000, guid: 76b088ec4ab7509439cc46745da8e3b9, type: 2}
+    quantity: 1
+    tier: 0
+    chancePercent: 17
+    note: Burnt scrap
+  - item: {fileID: 11400000, guid: df06c5a3216704f4eb7f01f338360507, type: 2}
+    quantity: 1
+    tier: 1
+    chancePercent: 7
+    note: Slightly better heal version
+  - item: {fileID: 11400000, guid: 14589db97470df84d992f35859ed6ff4, type: 2}
+    quantity: 1
+    tier: 2
+    chancePercent: 1.5
+    note: Seasoning scrap
+  - item: {fileID: 11400000, guid: 5c51f883140d076479cf0e7a5d4a5d7a, type: 2}
+    quantity: 1
+    tier: 3
+    chancePercent: 0.15
+    note: Minor unique food token
+  - item: {fileID: 11400000, guid: df06c5a3216704f4eb7f01f338360507, type: 2}
+    quantity: 1
+    tier: 4
+    chancePercent: 0.015
+    note: Perfect-quality roll
+  speedPenaltyUntilMastery: 1
+  biomeTags:
+  - Settlements
+  eraTags:
+  - Present

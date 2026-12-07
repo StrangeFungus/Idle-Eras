@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fe840747306fd541876dbbc70954ac5, type: 3}
+  m_Name: ore_iron
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Skills.ActionDefinition
+  id: ore_iron
+  displayName: Iron
+  skillId: Mining
+  levelRequirement: 15
+  baseTimeSeconds: 4
+  baseXp: 35
+  masteryXp: 35
+  inputs: []
+  primaryOutputs:
+  - item: {fileID: 11400000, guid: 0604c1b257c1f174bbdf59cc6560abd3, type: 2}
+    quantity: 1
+  secondaryDrops:
+  - item: {fileID: 11400000, guid: 1a33fb288f30bf24ca689a269a2ce900, type: 2}
+    quantity: 1
+    tier: 0
+    chancePercent: 18
+    note: Iron nuggets
+  - item: {fileID: 11400000, guid: 57b8a9b33cbd31047b941849b11494af, type: 2}
+    quantity: 1
+    tier: 1
+    chancePercent: 8
+    note: Small geode
+  - item: {fileID: 11400000, guid: c33eb677018b70843b08adf9d1956b6b, type: 2}
+    quantity: 1
+    tier: 2
+    chancePercent: 2
+    note: Medium geode
+  speedPenaltyUntilMastery: 1
+  biomeTags:
+  - Mountains
+  - Caves
+  - Coniferous
+  eraTags:
+  - Present

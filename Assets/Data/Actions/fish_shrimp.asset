@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fe840747306fd541876dbbc70954ac5, type: 3}
+  m_Name: fish_shrimp
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Skills.ActionDefinition
+  id: fish_shrimp
+  displayName: Shrimp
+  skillId: Fishing
+  levelRequirement: 1
+  baseTimeSeconds: 3
+  baseXp: 10
+  masteryXp: 10
+  inputs: []
+  primaryOutputs:
+  - item: {fileID: 11400000, guid: 5bb9a80d50033694d9bc9256aa6db20b, type: 2}
+    quantity: 1
+  secondaryDrops:
+  - item: {fileID: 11400000, guid: 53896c56182727045b32331a901d367f, type: 2}
+    quantity: 1
+    tier: 0
+    chancePercent: 20
+    note: Small scales
+  - item: {fileID: 11400000, guid: 55229c3d05ec61c4aa1ff8ab300624b8, type: 2}
+    quantity: 1
+    tier: 0
+    chancePercent: 20
+    note: Bait scraps
+  - item: {fileID: 11400000, guid: a363eb612188748409a22ed9e883e97c, type: 2}
+    quantity: 1
+    tier: 1
+    chancePercent: 6
+    note: Shrimp shell
+  - item: {fileID: 11400000, guid: a384f1bc104fbf74cbce76d03ae40439, type: 2}
+    quantity: 1
+    tier: 2
+    chancePercent: 1
+    note: Pearl fragment
+  - item: {fileID: 11400000, guid: 3de284729d9b2804b851b5b1fe375c39, type: 2}
+    quantity: 1
+    tier: 3
+    chancePercent: 0.1
+    note: Small unique charm
+  - item: {fileID: 11400000, guid: ff3bc9e1b10033c4fb379999e52546ac, type: 2}
+    quantity: 1
+    tier: 4
+    chancePercent: 0.01
+    note: Tiny aquatic pet chance
+  speedPenaltyUntilMastery: 0
+  biomeTags:
+  - Coasts
+  eraTags:
+  - Present

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fe840747306fd541876dbbc70954ac5, type: 3}
+  m_Name: bar_bronze
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Skills.ActionDefinition
+  id: bar_bronze
+  displayName: Bronze bar
+  skillId: Blacksmithing
+  levelRequirement: 1
+  baseTimeSeconds: 3
+  baseXp: 12.5
+  masteryXp: 12.5
+  inputs:
+  - item: {fileID: 11400000, guid: a2531f1838c450f40b51a4b8ae24c031, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: 405ae1cb345be5044b2c27e5d971b2ef, type: 2}
+    quantity: 1
+  primaryOutputs:
+  - item: {fileID: 11400000, guid: 86ad70d157dfbfc4a8b04f8ed41d12c1, type: 2}
+    quantity: 1
+  secondaryDrops:
+  - item: {fileID: 11400000, guid: 4544b4bd709f40d48a0eee8115ac8454, type: 2}
+    quantity: 1
+    tier: 0
+    chancePercent: 18
+    note: Spare copper
+  - item: {fileID: 11400000, guid: f834b1d5888d1a249b383e3013cecaee, type: 2}
+    quantity: 1
+    tier: 1
+    chancePercent: 6
+    note: Spare tin
+  speedPenaltyUntilMastery: 0
+  biomeTags:
+  - Grasslands
+  eraTags:
+  - Present
