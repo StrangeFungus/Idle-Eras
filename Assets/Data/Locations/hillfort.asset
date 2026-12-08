@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 943fb3eb058fa54478b8704cbf79b356, type: 3}
+  m_Name: hillfort
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.World.LocationDefinition
+  id: hillfort
+  displayName: Hillfort
+  biome: Hills & Foothills
+  summary: Mining town. Copper, tin, iron, the forge, and goblins on the road.
+  actionIds:
+  - ore_copper
+  - ore_tin
+  - ore_iron
+  - bar_bronze
+  - bar_iron
+  - tool_bronze_axe
+  - tool_bronze_pick
+  - tool_bronze_dagger
+  monsterIds:
+  - mon_goblin
+  mapLayerId: present
+  placedOnMap: 1
+  hexColumn: 271
+  hexRow: 20
+  markerLetter: H
+  hasBank: 1

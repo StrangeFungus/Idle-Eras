@@ -50,6 +50,8 @@ namespace IdleEras.Skills
         public List<ItemAmount> primaryOutputs = new List<ItemAmount>();
         public List<SecondaryDrop> secondaryDrops = new List<SecondaryDrop>();
         public bool speedPenaltyUntilMastery;
+        public bool estateOnly;
+        public bool clearsPlot;
         public List<string> biomeTags = new List<string>();
         public List<string> eraTags = new List<string>();
 

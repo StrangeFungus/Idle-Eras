@@ -35,6 +35,8 @@ MonoBehaviour:
     chancePercent: 8
     note: Small bird nest
   speedPenaltyUntilMastery: 0
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Grasslands
   - Temperate Forests

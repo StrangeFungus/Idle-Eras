@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 943fb3eb058fa54478b8704cbf79b356, type: 3}
+  m_Name: millbrook
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.World.LocationDefinition
+  id: millbrook
+  displayName: Millbrook
+  biome: Grasslands
+  summary: Starter town. Ordinary trees, wild forage, field rabbits, chickens, and a cook fire.
+  actionIds:
+  - tree_normal
+  - food_shrimp
+  - forage_berries
+  - forage_fiber
+  - forage_guam
+  - beast_rabbit
+  monsterIds:
+  - mon_chicken
+  mapLayerId: present
+  placedOnMap: 1
+  hexColumn: 161
+  hexRow: 133
+  markerLetter: M
+  hasBank: 1

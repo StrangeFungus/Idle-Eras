@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 943fb3eb058fa54478b8704cbf79b356, type: 3}
+  m_Name: oakshade
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.World.LocationDefinition
+  id: oakshade
+  displayName: Oakshade
+  biome: Temperate Forests
+  summary: Timber camp. Ordinary trees, oaks, and forest mushrooms.
+  actionIds:
+  - tree_normal
+  - tree_oak
+  - forage_berries
+  - forage_mushroom
+  monsterIds: []
+  mapLayerId: present
+  placedOnMap: 1
+  hexColumn: 272
+  hexRow: 20
+  markerLetter: O
+  hasBank: 0

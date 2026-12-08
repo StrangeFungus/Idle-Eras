@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e85f5ffda7cc2dd43bfe5c35ddefa574, type: 3}
+  m_Name: potion_attack
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Items.ItemDefinition
+  id: potion_attack
+  displayName: Attack potion
+  examineText: A weak attack potion. One drink adds a little melee damage for a few swings.
+  category: 7
+  defaultQuality: 1
+  upgradeSlotCount: 0
+  upgradeSlotKinds: 
+  tradeable: 1
+  sourceSkillId: Herblore
+  sourceBiome: 
+  baseValue: 8
+  healAmount: 0
+  toolSpeedBonus: 0
+  startingRefinement: 0
+  canBeNamed: 0
+  enchantmentId: 
+  isSocketItem: 0
+  drinkDamageBonus: 1
+  drinkRounds: 5

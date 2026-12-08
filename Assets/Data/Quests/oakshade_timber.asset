@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1f63dee4bb672c419858c72724961df, type: 3}
+  m_Name: oakshade_timber
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Quests.QuestDefinition
+  id: oakshade_timber
+  displayName: Oakshade Timber
+  summary: Oakshade's board asks for ordinary logs. Turn it in from the Quests page.
+  requiredItemId: log_normal
+  requiredCount: 5
+  requiredLocationId: 
+  requiredMonsterId: 
+  requiredKills: 0
+  rewardSkillId: Woodcutting
+  rewardXp: 100
+  rewardItemId: coins
+  rewardItemCount: 20
+  bonusItemId: 
+  bonusItemCount: 0

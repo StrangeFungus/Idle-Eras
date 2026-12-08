@@ -27,6 +27,8 @@ MonoBehaviour:
     quantity: 1
   secondaryDrops: []
   speedPenaltyUntilMastery: 0
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Grasslands
   eraTags:

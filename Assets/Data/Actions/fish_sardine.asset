@@ -50,6 +50,8 @@ MonoBehaviour:
     chancePercent: 0.01
     note: Filled between shrimp and trout
   speedPenaltyUntilMastery: 1
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Coasts
   eraTags:

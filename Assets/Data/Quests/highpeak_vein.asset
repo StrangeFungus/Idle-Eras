@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1f63dee4bb672c419858c72724961df, type: 3}
+  m_Name: highpeak_vein
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Quests.QuestDefinition
+  id: highpeak_vein
+  displayName: Highpeak Vein
+  summary: The Highpeak sample is mined at Hillfort until that range is on the map. Bring copper ore.
+  requiredItemId: copper_ore
+  requiredCount: 10
+  requiredLocationId: 
+  requiredMonsterId: 
+  requiredKills: 0
+  rewardSkillId: Mining
+  rewardXp: 80
+  rewardItemId: coins
+  rewardItemCount: 25
+  bonusItemId: 
+  bonusItemCount: 0

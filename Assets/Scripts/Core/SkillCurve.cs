@@ -10,6 +10,7 @@ namespace IdleEras.Core
     public static class SkillCurve
     {
         public const int SkillLevelCap = 200;
+        public const double MasteryDifficulty = 1.33;
 
         public static double XpToReachLevel(int level)
         {
@@ -22,7 +23,17 @@ namespace IdleEras.Core
 
         public static int SkillLevelFromXp(double xp)
         {
-            return LevelFromXp(xp, SkillLevelCap);
+            return LevelFromXp(xp, SkillLevelCap, false);
+        }
+
+        /// <summary>
+        /// Mastery uses the skill curve and then takes 1.33 times as much XP to reach each level.
+        /// </summary>
+        public static double MasteryXpToReachLevel(int level)
+        {
+            if (level <= 1)
+                return 0;
+            return Math.Floor(XpToReachLevel(level) * MasteryDifficulty);
         }
 
         /// <summary>
@@ -30,16 +41,16 @@ namespace IdleEras.Core
         /// </summary>
         public static int MasteryLevelFromXp(double xp)
         {
-            return LevelFromXp(xp, 5000);
+            return LevelFromXp(xp, 5000, true);
         }
 
-        static int LevelFromXp(double xp, int maxLevel)
+        static int LevelFromXp(double xp, int maxLevel, bool mastery)
         {
             if (xp <= 0 || double.IsNaN(xp) || double.IsInfinity(xp))
                 return 1;
 
             int level = 1;
-            while (level < maxLevel && XpToReachLevel(level + 1) <= xp)
+            while (level < maxLevel && (mastery ? MasteryXpToReachLevel(level + 1) : XpToReachLevel(level + 1)) <= xp)
                 level++;
 
             return level;

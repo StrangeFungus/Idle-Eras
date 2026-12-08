@@ -57,6 +57,8 @@ MonoBehaviour:
     chancePercent: 0.01
     note: Perfect-quality roll
   speedPenaltyUntilMastery: 0
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Settlements
   eraTags:

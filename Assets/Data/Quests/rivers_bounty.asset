@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1f63dee4bb672c419858c72724961df, type: 3}
+  m_Name: rivers_bounty
+  m_EditorClassIdentifier: Assembly-CSharp::IdleEras.Quests.QuestDefinition
+  id: rivers_bounty
+  displayName: River's Bounty
+  summary: Riverwatch wants a basket of raw shrimp. A unique lure is not in the game yet.
+  requiredItemId: shrimp
+  requiredCount: 8
+  requiredLocationId: 
+  requiredMonsterId: 
+  requiredKills: 0
+  rewardSkillId: Fishing
+  rewardXp: 80
+  rewardItemId: coins
+  rewardItemCount: 30
+  bonusItemId: 
+  bonusItemCount: 0

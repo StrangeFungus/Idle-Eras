@@ -39,6 +39,8 @@ MonoBehaviour:
     chancePercent: 6
     note: Spare tin
   speedPenaltyUntilMastery: 0
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Grasslands
   eraTags:

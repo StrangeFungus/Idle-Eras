@@ -28,3 +28,6 @@ MonoBehaviour:
   startingRefinement: 0
   canBeNamed: 0
   enchantmentId: 
+  isSocketItem: 0
+  drinkDamageBonus: 0
+  drinkRounds: 0

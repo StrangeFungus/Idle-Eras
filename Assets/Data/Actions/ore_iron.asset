@@ -40,6 +40,8 @@ MonoBehaviour:
     chancePercent: 2
     note: Medium geode
   speedPenaltyUntilMastery: 1
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Mountains
   - Caves

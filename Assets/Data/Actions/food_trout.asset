@@ -52,6 +52,8 @@ MonoBehaviour:
     chancePercent: 0.02
     note: Perfect trout
   speedPenaltyUntilMastery: 1
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Settlements
   eraTags:

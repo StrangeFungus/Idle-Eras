@@ -65,6 +65,8 @@ MonoBehaviour:
     chancePercent: 0.01
     note: Rare fishing-related pet
   speedPenaltyUntilMastery: 1
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Rivers
   eraTags:

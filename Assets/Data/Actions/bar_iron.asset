@@ -37,6 +37,8 @@ MonoBehaviour:
     chancePercent: 6
     note: Small geode
   speedPenaltyUntilMastery: 1
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Mountains
   eraTags:

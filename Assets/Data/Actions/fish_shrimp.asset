@@ -55,6 +55,8 @@ MonoBehaviour:
     chancePercent: 0.01
     note: Tiny aquatic pet chance
   speedPenaltyUntilMastery: 0
+  estateOnly: 0
+  clearsPlot: 0
   biomeTags:
   - Coasts
   eraTags:

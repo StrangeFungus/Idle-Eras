@@ -10,7 +10,9 @@ namespace IdleEras.Items
         Equipment,
         Currency,
         Secondary,
-        Other
+        Other,
+        Potion,
+        Relic
     }
 
     /// <summary>
@@ -63,5 +65,11 @@ namespace IdleEras.Items
         public int startingRefinement;
         public bool canBeNamed;
         public string enchantmentId;
+        [Tooltip("This item can be placed in one upgrade slot. It is a relic or talisman, not a tool part.")]
+        public bool isSocketItem;
+        [Tooltip("Melee damage added while this potion's effect is active.")]
+        public int drinkDamageBonus;
+        [Tooltip("How many of your swings the drink lasts.")]
+        public int drinkRounds;
     }
 }
